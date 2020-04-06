@@ -47,11 +47,11 @@ BackgroundSearchSensitivity | An option to alter the Blastn settings which will 
 
 ## Detailed Parameter Breakdown
 
-##### PriorAlign
+### PriorAlign
 
 This option can be used if you are planning to rerun analysis on the same target (InputFile).
 
-##### PriorBindingSite
+### PriorBindingSite
 
 This option can be used if you want to re-run the analysis for a given target whilst improving parameter stringency. For example, reducing the DimerisationThresh parameter from 40 to 15.
 
@@ -61,7 +61,7 @@ However, it is necessary to regenerate the binding sites file under the followin
 * If the BackgroundCheck parameter is altered.
 * If the InputFile parameter is altered.
 
-##### IdentityThreshold
+### IdentityThreshold
 
 As explained in [Output File Descriptions](https://github.com/MatthewHiggins2017/PrimedRPA/), if the input file contains multiple sequences, each index position in the alignment will be assigned an identity score. Each oligo binding site will be assigned an overall score as the mean of the identity scores of the index positions it covers. For example:
 
@@ -83,7 +83,7 @@ As explained in [Output File Descriptions](https://github.com/MatthewHiggins2017
 
  An oligo whose binding site covers index positions 0-12, will have an Identity Score of 0.962. Therefore, under the default IdentityThreshold parameter, this oligo binding site will be excluded (0.962x100 < 99).
 
-##### CrossReactivityThresh
+### CrossReactivityThresh
 
 If a cross-reactivity check is required, the specified fasta file, containing all background sequences, is converted into a Blastn Database. Each oligo binding site is then checked against this database and cross-reactivity score generated for each hit as follows:
 
@@ -98,7 +98,7 @@ Each hit is then ranked according to its cross-reactivity score, and the maximum
 
 
 
-##### HardCrossReactFilter
+### HardCrossReactFilter
 
 This parameter was added with the goal of providing a stringent cross-reactivity filter. Research has shown that primers as short as 18 nucleotides can result in
 successful RPA-based amplification and that mismatches present within the primer binding region can be tolerated if located away from the 3' primer terminus. Ref: [DOI: 10.1128/mBio.00135-13](https://mbio.asm.org/content/4/2/e00135-13) & [Utilising Short Primers](https://www.twistdx.co.uk/en/rpa/using-pcr-primers). Therefore, the hard-fail cross reactivity filter system follows the logic described below:
@@ -143,7 +143,7 @@ GGCCCCAAGGTTTACCCAATAA 3' Score = 3+2+1.5+(1x18)+(1x-1) = 23.5
 
 
 
-##### DimerisationThresh
+### DimerisationThresh
 
 This parameter is used in two stages:
 
@@ -167,7 +167,7 @@ TTTATTGTAATCGTGGAGTCAGGCTTTCTGTGGTAGCATCTGACGGAGCA
 ```
 
 
-##### BackgroundSearchSensitivity
+### BackgroundSearchSensitivity
 
 Please see the table below for the specific Blastn parameters utilised under each setting:
 

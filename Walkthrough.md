@@ -306,7 +306,6 @@ Now we want to quantify the concentration of HPV DNA in our samples; to do this,
 Please alter the parameters file to include the Exo probe preference as follows:
 
 ```
-
 This parameters file will guide the PrimedRPA-based primer and probe design process. Please follow the instructions outlined below:
 
 ----####----

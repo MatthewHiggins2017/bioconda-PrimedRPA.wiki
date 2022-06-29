@@ -167,7 +167,7 @@ Please indicate if you would like to use a previously generated Alignment File: 
 >NO
 
 Please indicate if you would like to use the previously generated Binding Sites: [NO or File path]
->HPV_Run_1_PrimedRPA_Oligo_Binding_Sites.csv
+>NO
 
 Please enter the path, from your current working directory, to the input fasta file:
 >GCF_000896435.1_ViralProj76727_genomic.fna
@@ -209,16 +209,16 @@ Below please insert the maximum percentage GC content for primer/probe:
 >70
 
 Below please indicate the percentage match tolerance for primer-probe dimerisation and secondary structure formation:
->35
+>80
 
 Please enter [No or Path to Background file] below to identify if you want to perform a background DNA binding check:
 >NO
 
+Below please insert the percentage background cross reactivity threshold:
+>35
+
 Below please indicate if you would like to implement a Background Hard Fail Filter [NO,YES]:
 >NO
-
-Below please insert the percentage background cross reactivity threshold:
->65
 
 Please define the maximum number of sets you would like to identify:
 >5
@@ -229,8 +229,10 @@ Please define the number of threads available:
 Blastn Cross Reactivity Search Settings [Basic or Advanced or Fast]
 >Fast
 
+
 Blastn Evalue
 >1000
+
 ```
 
 Then re-run the analysis:

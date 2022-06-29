@@ -109,6 +109,11 @@ Please define the number of threads available:
 
 Blastn Cross Reactivity Search Settings [Basic or Advanced or Fast]
 >Fast
+
+
+Blastn Evalue
+>1000
+
 ```
 
 #### Step 2
@@ -223,6 +228,9 @@ Please define the number of threads available:
 
 Blastn Cross Reactivity Search Settings [Basic or Advanced or Fast]
 >Fast
+
+Blastn Evalue
+>1000
 ```
 
 Then re-run the analysis:
@@ -374,6 +382,9 @@ Please define the number of threads available:
 
 Blastn Cross Reactivity Search Settings [Basic or Advanced or Fast]
 >Fast
+
+Blastn Evalue
+>1000
 ```
 
 

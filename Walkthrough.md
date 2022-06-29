@@ -339,7 +339,6 @@ percentage identity required for the primers and probes target binding sites:
 Please indicate if a primer identity anchor is required. [NO or length of anchor]
 >NO
 
-
 Desired primer length (This can be a range: 28-32 or fixed value: 32):
 >32
 
@@ -363,17 +362,16 @@ Below please insert the maximum percentage GC content for primer/probe:
 >70
 
 Below please indicate the percentage match tolerance for primer-probe dimerisation and secondary structure formation:
->35
+>80
 
 Please enter [No or Path to Background file] below to identify if you want to perform a background DNA binding check:
 >NO
 
-Below please indicate if you would like to implement a Background Hard Fail Filter [NO,YES]:
->NO
-
-
 Below please insert the percentage background cross reactivity threshold:
 >65
+
+Below please indicate if you would like to implement a Background Hard Fail Filter [NO,YES]:
+>NO
 
 Please define the maximum number of sets you would like to identify:
 >5
@@ -386,7 +384,11 @@ Blastn Cross Reactivity Search Settings [Basic or Advanced or Fast]
 
 Blastn Evalue
 >1000
+
 ```
+
+
+
 
 
 Again, trigger analysis with the following command:
